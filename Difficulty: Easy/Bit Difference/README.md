@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/bit-difference-1587115620/1">Bit Difference</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given two numbers <strong>a</strong> and <strong>b</strong>. The task is&nbsp;to count the number of bits needed to be flipped<strong> </strong>to convert a to b.</span></p><p><span style="font-size: 18px;"><strong>Note :</strong> Flipping a bit means changing its value from 1 to 0 or from 0 to 1.</span></p><p><span style="font-size: 18px;"><strong>Examples</strong></span><span style="font-size: 18px;"><strong>:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>a = 10, b = 20
+<strong>Output</strong>: 4
+<strong>Explanation</strong>: a = 01010, b = 10100. The two differ in 4 bit positions (a XOR b = 11110), so 4 flips are needed.</span>
+</pre><pre><span style="font-size: 18px;"><strong>Input</strong>: a = 20, b = 25
+<strong>Output</strong>: 3
+<strong>Explanation</strong>: a = 10100, b = 11001. The two differ in 3 bit positions (a XOR b = 01101), so 3 flips are needed.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Bit Magic</code>&nbsp;
